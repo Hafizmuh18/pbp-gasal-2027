@@ -25,13 +25,13 @@ title: "Pembagian dan Pencarian Ruangan Kuis"
 
 ::: {.content-visible when-profile="id"}
 ::: {.callout-note}
-Pembagian ruangan di halaman ini berlaku untuk **Kuis 1 (Rabu, 23 September 2026)**. Pembagian untuk Kuis 2 dan Kuis 3 akan diumumkan terpisah menjelang tanggal masing-masing. Lihat [Peraturan dan Ketentuan Kuis](peraturan-kuis.qmd) untuk aturan lengkap.
+Pembagian ruangan di halaman ini berlaku untuk **Kuis 1 (Rabu, 23 September 2026)**. Pembagian ruangan yang sama juga berlaku untuk **Kuis 3 (Rabu, 2 Desember 2026)**. Lihat [Peraturan dan Ketentuan Kuis](peraturan-kuis.qmd) untuk aturan lengkap.
 :::
 :::
 
 ::: {.content-visible when-profile="en"}
 ::: {.callout-note}
-The room assignment on this page applies to **Quiz 1 (Wednesday, September 23, 2026)**. Assignments for Quiz 2 and Quiz 3 will be announced separately closer to their respective dates. See the [Quiz Rules and Regulations](peraturan-kuis.qmd) page for the full rules.
+The room assignment on this page applies to **Quiz 1 (Wednesday, September 23, 2026)**. The same room assignment also applies to **Quiz 3 (Wednesday, December 2, 2026)**. See the [Quiz Rules and Regulations](peraturan-kuis.qmd) page for the full rules.
 :::
 :::
 
